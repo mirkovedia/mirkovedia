@@ -33,12 +33,12 @@ export function mes(texto, orden) {
   return L.poner(placa(0, 0, 64, 36, 7, 1.8, 3, 4), L.texto(texto, 32, 24.2, 18, { color: BLANCO, ancla: 0.5 }), reflejo(L, "r", 0, 0, 64, 36, 7, 7, n(0.3 + orden * 0.16)));
 }
 
-// El rol, debajo de la portada, y lo que hago pasando de a una frase. En el celular se ve más grande.
+// El rol, debajo de la portada, y lo que hago pasando de a una frase: cada una entra cuando la anterior terminó de irse. En el celular se ve más grande.
 export function rol(t, i) {
-  const { rol: titulo, frases, lugar } = TXT[i], L = new Lienzo(1012, 96, `${titulo}. ${lugar}`, false), giro = [lugar, ...frases], turno = 3.2, total = turno * giro.length;
-  L.css = `.chico{display:none}@media(max-width:560px){.chico{display:inline}.grande{display:none}}.f{animation:f ${n(total)}s infinite both}.f+.f{opacity:0}` + pasos("f", total, [[0, "opacity:0;transform:translateY(16px)"], [0.4, "opacity:1;transform:none"], [turno - 0.1, "opacity:1;transform:none"], [turno + 0.3, "opacity:0;transform:translateY(-16px)"], [total, "opacity:0;transform:translateY(-16px)"]]);
+  const { rol: titulo, frases, lugar } = TXT[i], L = new Lienzo(1012, 96, `${titulo}. ${lugar}`, false), giro = [lugar, ...frases], turno = 3.4, total = turno * giro.length;
+  L.css = `.chico{display:none}@media(max-width:560px){.chico{display:inline}.grande{display:none}}.f{animation:f ${n(total)}s infinite both}.f+.f{opacity:0}` + pasos("f", total, [[0, "opacity:0;transform:translateY(16px)"], [0.4, "opacity:1;transform:none"], [turno - 0.35, "opacity:1;transform:none"], [turno, "opacity:0;transform:translateY(-16px)"], [total, "opacity:0;transform:translateY(-16px)"]]);
   for (const [clase, a, b, y1, y2] of [["grande", 34, 22, 40, 77], ["chico", 48, 34, 42, 86]])
-    L.poner(`<g class="${clase}">${L.texto(titulo, 506, y1, a, { peso: "9", color: t.tinta, ancla: 0.5 })}${giro.map((f, k) => L.texto(f, 506, y2, b, { color: k ? t.fuerte : t.medio, ancla: 0.5, extra: ` class="f" style="animation-delay:${n(k * turno - (k ? 0 : 0.4))}s"` })).join("")}</g>`);
+    L.poner(`<g class="${clase}">${L.texto(titulo, 506, y1, a, { peso: "9", color: t.tinta, ancla: 0.5 })}${giro.map((f, k) => L.texto(f, 506, y2, b, { color: k ? t.fuerte : t.medio, ancla: 0.5, extra: ` class="f" style="animation-delay:${n(k * turno - 0.4)}s"` })).join("")}</g>`);
   return L;
 }
 

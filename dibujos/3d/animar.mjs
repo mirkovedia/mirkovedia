@@ -15,6 +15,8 @@ import { chromium } from "playwright";
 const FPS = 24;
 // Ancho, alto y compresión (más alto, más liviano).
 const ESCENAS = { ciudad: [1280, 688, 53], bbti: [760, 560, 38], kdb: [760, 560, 38], mirkkkov: [760, 560, 38], barberko: [760, 560, 38], mapko: [760, 560, 38], qupuy: [760, 560, 38], avenida1: [1280, 200, 44], avenida2: [1280, 200, 44], cierre: [1280, 560, 52] };
+// De día, el fondo se manda por encima del blanco: así la compresión no lo ensucia y se funde con la página.
+const BLANCO = ",lutyuv=y='if(gte(val,940),960,if(gte(val,925),val+20*pow((val-925)/15,2)*(3-2*(val-925)/15),val))'";
 const SIN_TEXTO = ["barberko", "mapko", "avenida1", "avenida2"]; // iguales en los dos idiomas: alcanza con la versión en español
 
 const [cuales = "ciudad", idiomas = "es en", temas = "noche dia"] = process.argv.slice(2).map((a) => a.trim()).filter(Boolean);
@@ -51,7 +53,7 @@ try {
     await pagina.close();
     if (errores.length) throw new Error(`${nombre}: ${errores[0]}`);
 
-    const f = spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-framerate", String(FPS), "-i", join(cuadros, "%04d.png"), "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p10le", "-c:v", "libsvtav1", "-preset", "3", "-crf", String(crf), "-svtav1-params", "tune=0:enable-overlays=1:scd=0:keyint=-1", "-color_primaries", "bt709", "-color_trc", "iec61966-2-1", "-colorspace", "bt709", "-loop", "0", salida], { encoding: "utf8" });
+    const f = spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-framerate", String(FPS), "-i", join(cuadros, "%04d.png"), "-vf", `scale=out_color_matrix=bt709:out_range=tv,format=yuv420p10le${tema === "dia" ? BLANCO : ""}`, "-c:v", "libsvtav1", "-preset", "3", "-crf", String(crf), "-svtav1-params", "tune=0:enable-overlays=1:scd=0:keyint=-1", "-color_primaries", "bt709", "-color_trc", "iec61966-2-1", "-colorspace", "bt709", "-loop", "0", salida], { encoding: "utf8" });
     if (f.status !== 0) throw new Error(`${nombre}: ffmpeg terminó con error\n${f.error ?? f.stderr}`);
     const { size } = await stat(salida);
     // Una escena de verdad nunca pesa tan poco: si pasa, algo salió en negro.
