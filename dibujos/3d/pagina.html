@@ -1,0 +1,21 @@
+<!doctype html>
+<meta charset="utf-8">
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+<body style="margin:0;background:#888">
+<script type="module">
+// Abre una escena y deja en window.cuadro una función que dibuja cualquier instante de la vuelta (0 a 1).
+import { cargar, DIA, NOCHE } from "./comun.js";
+
+const q = new URLSearchParams(location.search), escena = await import(`./${q.get("escena")}.js`);
+const datos = await (await fetch("../proyectos.json")).json();
+await cargar();
+const s = escena.crear(q.get("tema") === "dia" ? DIA : NOCHE, { ancho: +q.get("ancho"), alto: +q.get("alto"), idioma: q.get("idioma"), hoy: new Date(q.get("hoy")), datos });
+
+window.DURA = escena.DURA;
+window.cuadro = async (t) => {
+  s.cuadro(t);
+  const png = await new Promise((listo) => s.lienzo.toBlob(listo, "image/png")), lector = new FileReader();
+  return new Promise((listo) => { lector.onload = () => listo(lector.result.split(",")[1]); lector.readAsDataURL(png); });
+};
+window.listo = true;
+</script>

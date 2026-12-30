@@ -1,0 +1,42 @@
+name: Animaciones 3D
+
+on:
+  schedule:
+    - cron: "41 9 1 * *" # el primero de cada mes, 5:41 en Bolivia
+  workflow_dispatch:
+    inputs:
+      escenas:
+        description: "Escenas separadas por espacios, o la palabra todas"
+        default: ciudad
+
+permissions:
+  contents: write
+
+concurrency: animaciones
+
+jobs:
+  renderizar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: npm ci && npx playwright install --with-deps --only-shell chromium
+        working-directory: dibujos/3d
+      - run: node animar.mjs "$ESCENAS"
+        working-directory: dibujos/3d
+        env:
+          ESCENAS: ${{ inputs.escenas || 'ciudad' }}
+      # La rama animaciones tiene un solo commit que se reemplaza, así el repo no engorda.
+      - uses: actions/checkout@v7
+        with:
+          ref: animaciones
+          path: rama
+      - name: Publicar
+        working-directory: rama
+        run: |
+          cp ../dibujos/3d/salida/*.avif .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit --amend --reset-author -m "Animaciones 3D del perfil" && git push --force origin animaciones; }

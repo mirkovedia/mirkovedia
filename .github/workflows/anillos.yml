@@ -1,0 +1,31 @@
+name: Anillos
+
+on:
+  schedule:
+    - cron: "23 10 * * 1" # lunes, 6:23 en Bolivia
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["dibujos/**", "!dibujos/3d/**"]
+
+permissions:
+  contents: write
+
+concurrency: anillos
+
+jobs:
+  dibujar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node dibujos/actualizar.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: node dibujos/anillos.mjs && node dibujos/figuras.mjs && node dibujos/senales.mjs
+      - name: Guardar si algo cambió
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets dibujos/proyectos.json
+          git diff --cached --quiet || { git commit -m "Actualiza los anillos" && git push; }

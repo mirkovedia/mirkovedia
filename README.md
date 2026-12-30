@@ -1,90 +1,216 @@
-<div align="center">
+<p align="center">
+<a href="https://mirkovedia.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/ciudad-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/anillos-es-oscuro.svg">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/ciudad-es-dia.avif">
+  <img width="100%" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/anillos-es-claro.svg" alt="Mirko Baron Vedia, desarrollador full-stack en Santa Cruz de la Sierra, Bolivia. Sus proyectos, dibujados como una maqueta de los anillos de la ciudad">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/rol-es-oscuro.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/rol-es-claro.svg" alt="Desarrollador full-stack. Santa Cruz de la Sierra, Bolivia">
+</picture>
+</a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:D97757&height=200&section=header&text=Mirko%20Baron%20Vedia&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Estudiante%20de%20Sistemas%20%7C%20Apasionado%20por%20la%20IA&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<p align="center">Mi año, en una maqueta de los anillos de Santa Cruz. Cada bloque es un proyecto: más commits, más alto.</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=D97757&center=true&vCenter=true&width=600&lines=Estudiante+de+Ing.+en+Sistemas+%F0%9F%8E%93;Construyendo+cosas+con+IA+%F0%9F%A4%96;Aprendiendo+cada+d%C3%ADa+%F0%9F%9A%80;Santa+Cruz+de+la+Sierra%2C+Bolivia+%F0%9F%8C%8E)](https://git.io/typing-svg)
+<p align="center">
+<a href="https://mirkovedia.vercel.app"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/boton-portafolio-es.svg" height="50" alt="Portafolio"></a>
+<a href="https://www.linkedin.com/in/mirko-baron-vedia-7702663b2"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/boton-linkedin-es.svg" height="50" alt="LinkedIn"></a>
+<a href="mailto:baronvedia@gmail.com"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/boton-correo-es.svg" height="50" alt="Correo"></a>
+<a href="https://github.com/mirkovedia/mirkovedia/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/boton-idioma-es.svg" height="50" alt="Read in English"></a>
+</p>
 
-<br/>
+Soy desarrollador full-stack en Santa Cruz de la Sierra, Bolivia, y estudio Ingeniería de Sistemas en la UTEPSA. Hago sistemas a medida: el ERP de una fábrica de tableros eléctricos, puntos de venta que funcionan sin internet y tiendas online. También construyo herramientas forenses en Go y aplicaciones sobre blockchain.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mirko-baron-vedia-7702663b2)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=baronvedia@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=mirkovedia&style=for-the-badge&color=D97757&label=PROFILE+VIEWS)
+## Proyectos
 
-</div>
+<a href="https://mirkovedia.vercel.app/proyectos/bbti-erp-ordenes-de-fabricacion">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/bbti-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/bbti-es-oscuro.svg">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/bbti-es-dia.avif">
+  <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/bbti-es-claro.svg" alt="Tablero con cinco llaves que se encienden: ingeniería, logística, producción, pruebas y entrega">
+</picture>
+</a>
 
----
+### BBTI ERP
 
-## 🙋 Sobre mí
-```yaml
-nombre:     Mirko Baron Vedia
-rol:        Estudiante de Ingeniería en Sistemas — UTEPSA
-ubicacion:  Santa Cruz de la Sierra, Bolivia
-intereses:  IA, automatización, Web3, desarrollo web
-estado:     Aprendiendo, construyendo y rompiendo cosas
-```
+Sigue cada pedido de una fábrica de tableros eléctricos, de los planos a la entrega. Cinco etapas con firma y un enlace para que el cliente vea el avance.
 
-- 🎓 Estudiante de **Ingeniería en Sistemas** en la UTEPSA
-- 🤖 Me manejo muy bien con **herramientas de IA** — Claude, Claude Code, Codex, Antigravity
-- 🛠️ Construyo proyectos con **Node.js, JavaScript y APIs de IA**
-- - 🇬🇧 Inglés **B1** — lectura y escritura fluida, mejorando constantemente
-- 📖 Aprendiendo constantemente — no domino ningún lenguaje del todo, pero avanzo rápido
-- 💡 Me interesa usar IA para **automatizar procesos reales**
+`Next.js` `PostgreSQL` `Prisma` `Docker`
 
----
+[Caso de estudio](https://mirkovedia.vercel.app/proyectos/bbti-erp-ordenes-de-fabricacion) · Código privado
 
-## 🛠️ Herramientas que uso
+<br clear="left">
 
-<div align="center">
+<a href="https://kdb-stores.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/kdb-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/kdb-es-oscuro.svg">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/kdb-es-dia.avif">
+  <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/kdb-es-claro.svg" alt="Un pedido recorre seis paradas, de recibido a entregado">
+</picture>
+</a>
 
-**IA & Agentes**
+### KDB Stores
 
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+Tienda de zapatillas donde se compra sin crear una cuenta y el pedido se sigue en vivo, con panel de productos, stock y pedidos.
 
-**Lenguajes (en progreso 📚)**
+`Next.js` `Supabase` `Resend` `Tailwind CSS`
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[Ver en vivo](https://kdb-stores.vercel.app) · [Código](https://github.com/mirkovedia/kdb-stores) · [Caso de estudio](https://mirkovedia.vercel.app/proyectos/kdb-stores-tienda-online)
 
-**Entorno & DevOps**
+<br clear="left">
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<a href="https://mirkovedia.vercel.app/proyectos/mirkkkov-anticheat-forense">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mirkkkov-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mirkkkov-es-oscuro.svg">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mirkkkov-es-dia.avif">
+  <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mirkkkov-es-claro.svg" alt="Treinta días de actividad de una PC con una ráfaga de archivos borrados marcada">
+</picture>
+</a>
 
-</div>
+### Mirkkkov
 
----
+Agente forense para Windows que, con permiso del jugador, reconstruye 30 días de actividad para detectar trampas. Un solo .exe y 350 pruebas automáticas.
 
-## 📊 GitHub Stats
+`Go` `Windows API` `NTFS` `WebView2`
 
-<div align="center">
+[Código](https://github.com/mirkovedia/mirkkkov-pc) · [Caso de estudio](https://mirkovedia.vercel.app/proyectos/mirkkkov-anticheat-forense)
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mirkovedia&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=D97757&icon_color=D97757&text_color=ffffff"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirkovedia&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=D97757&text_color=ffffff"/>
+<br clear="left">
 
-</div>
+<a href="https://mirkovedia.vercel.app/proyectos/barberko-pos-barberia">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/barberko-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/barberko-es-oscuro.svg">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/barberko-es-dia.avif">
+  <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/barberko-es-claro.svg" alt="Agenda de tres barberos y un comprobante que se imprime sin internet">
+</picture>
+</a>
 
-<div align="center">
+### BarberKO
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=mirkovedia&theme=tokyonight&hide_border=true&background=0d1117&stroke=D97757&ring=D97757&fire=ffffff&currStreakLabel=D97757)](https://git.io/streak-stats)
+Punto de venta de escritorio para barberías: turnos, caja y comisiones por barbero en una sola pantalla. Funciona sin internet.
 
-</div>
+`Electron` `React` `TypeScript` `SQLite`
 
----
+[Código](https://github.com/mirkovedia/VentaRapida-Barber) · [Caso de estudio](https://mirkovedia.vercel.app/proyectos/barberko-pos-barberia)
 
-<div align="center">
+<br clear="left">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:0d1117&height=120&section=footer&text=Aprendiendo+y+construyendo+desde+Bolivia+%F0%9F%8C%8E&fontSize=14&fontColor=ffffff&fontAlignY=65" width="100%"/>
+<a href="https://mirkovedia.vercel.app/proyectos/mapko-escaner-negocios">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mapko-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mapko-es-oscuro.svg">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mapko-es-dia.avif">
+  <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mapko-es-claro.svg" alt="Un radar recorre un mapa y puntúa los negocios que encuentra">
+</picture>
+</a>
 
-</div>
+### MapKo
 
-## 🌐 3D Contribution Calendar
+Escanea una zona de Google Maps y puntúa de 0 a 100 qué negocios necesitan un sitio web, para exportar los contactos.
 
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contributions" width="100%"/>
-</div>
+`Next.js` `Supabase` `Google Maps API` `Stripe`
+
+[Código](https://github.com/mirkovedia/MapKo) · [Caso de estudio](https://mirkovedia.vercel.app/proyectos/mapko-escaner-negocios)
+
+<br clear="left">
+
+<a href="https://qupuy.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/qupuy-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/qupuy-es-oscuro.svg">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/qupuy-es-dia.avif">
+  <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/qupuy-es-claro.svg" alt="Un acceso pasa de María a su hermana y después a un vecino">
+</picture>
+</a>
+
+### Qupuy
+
+Cursos cuyo acceso se le puede pasar a otra persona, como se presta un libro. Hecho en 48 horas en el ETH Bolivia Buildathon.
+
+`Next.js` `Unlock Protocol` `wagmi` `viem`
+
+[Ver en vivo](https://qupuy.vercel.app) · [Código](https://github.com/mirkovedia/qupuy) · [Caso de estudio](https://mirkovedia.vercel.app/proyectos/qupuy-cursos-token-gated)
+
+<br clear="left">
+
+<p align="center"><a href="https://mirkovedia.vercel.app/proyectos"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/boton-casos-es.svg" height="50" alt="Ver los 17 casos de estudio"></a></p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida1-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/avenida-1-oscuro.svg">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida1-es-dia.avif">
+  <img width="100%" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/avenida-1-claro.svg" alt="">
+</picture>
+</p>
+
+## Hackathons de 2026
+
+<table>
+<tr>
+<td width="86"><a href="https://github.com/nadevrix/happy-the-christmas"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mes-dic-es.svg" width="60" alt="Diciembre"></a></td>
+<td><b><a href="https://github.com/nadevrix/happy-the-christmas">Happy the Christmas</a></b> · Christmas Game Hackathon<br>Videojuego 3D navideño, en equipo. Hice los modelos 3D.</td>
+</tr>
+<tr>
+<td width="86"><a href="https://github.com/RonaldGaymer2002/Oso"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mes-nov-es.svg" width="60" alt="Noviembre"></a></td>
+<td><b><a href="https://github.com/RonaldGaymer2002/Oso">Oso</a></b> · Dev3pack, Solana<br>Retiene la seña de una venta hasta la entrega. En equipo, hice la integración de pagos.</td>
+</tr>
+<tr>
+<td width="86"><a href="https://github.com/mirkovedia/qupuy"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mes-sep-es.svg" width="60" alt="Septiembre"></a></td>
+<td><b><a href="https://github.com/mirkovedia/qupuy">Qupuy</a></b> · ETH Bolivia Buildathon<br>Cursos con acceso transferible.</td>
+</tr>
+<tr>
+<td width="86"><a href="https://github.com/mirkovedia/MinkAI"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mes-may-es.svg" width="60" alt="Mayo"></a></td>
+<td><b><a href="https://github.com/mirkovedia/MinkAI">MinkAI</a></b> · Build With AI<br>El agricultor saca una foto de la plaga y el sistema avisa a toda la zona.</td>
+</tr>
+<tr>
+<td width="86"><a href="https://github.com/mirkovedia/avalayllu"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mes-may-es.svg" width="60" alt="Mayo"></a></td>
+<td><b><a href="https://github.com/mirkovedia/avalayllu">AvalAyllu</a></b> · Avalanche LatAm Institucional<br>El pasanaku de siempre, con contratos que reparten el pozo solos.</td>
+</tr>
+<tr>
+<td width="86"><a href="https://github.com/mirkovedia/SENTINEL-AI"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mes-mar-es.svg" width="60" alt="Marzo"></a></td>
+<td><b><a href="https://github.com/mirkovedia/SENTINEL-AI">Sentinel AI</a></b> · Aleph Hackathon, Avalanche<br>Revisa las acciones de un agente de IA y frena las peligrosas antes de que se ejecuten.</td>
+</tr>
+</table>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida2-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/avenida-2-oscuro.svg">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida2-es-dia.avif">
+  <img width="100%" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/avenida-2-claro.svg" alt="">
+</picture>
+</p>
+
+## Con qué trabajo
+
+<table>
+<tr><td><b>Web</b></td><td>TypeScript, React, Next.js, Tailwind CSS</td></tr>
+<tr><td><b>Datos y backend</b></td><td>Node.js, PostgreSQL, Supabase, Prisma, SQLite</td></tr>
+<tr><td><b>Escritorio y móvil</b></td><td>Electron, Go, Flutter</td></tr>
+<tr><td><b>IA</b></td><td>API de Claude, visión, agentes, skills y plugins de Claude Code</td></tr>
+<tr><td><b>Blockchain</b></td><td>Solidity, Hardhat, wagmi, viem</td></tr>
+<tr><td><b>Operación</b></td><td>Docker, GitHub Actions, Vercel, Cloudflare R2</td></tr>
+</table>
+
+**Código abierto:** [crea-tu-skin-3d](https://github.com/mirkovedia/crea-tu-skin-3d), una skill para Claude que convierte una foto en tu propio personaje 3D.
+
+**Este perfil:** la maqueta está hecha en Three.js y GitHub Actions la vuelve a renderizar cada mes con los commits nuevos. [Cómo funciona](https://github.com/mirkovedia/mirkovedia/blob/main/dibujos/LEEME.md).
+
+<p align="center">
+<a href="https://mirkovedia.vercel.app/contacto">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/cierre-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/cierre-es-oscuro.svg">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/cierre-es-dia.avif">
+  <img width="100%" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/cierre-es-claro.svg" alt="Próxima salida: tu proyecto. Contame qué necesitás">
+</picture>
+</a>
+</p>

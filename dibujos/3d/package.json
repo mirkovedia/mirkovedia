@@ -1,0 +1,11 @@
+{
+  "name": "perfil-3d",
+  "private": true,
+  "type": "module",
+  "description": "Las escenas en 3D del perfil",
+  "scripts": { "animar": "node animar.mjs" },
+  "dependencies": {
+    "playwright": "1.63.0",
+    "three": "0.170.0"
+  }
+}

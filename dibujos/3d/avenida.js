@@ -1,0 +1,34 @@
+// La avenida que separa las secciones: la cámara la recorre de costado y la ciudad pasa sin repetirse a la vista.
+import { T, TAU, auto, azar, brillante, cubo, estudio, malla, mancha, mat, materialCasas, rad } from './piezas.js';
+export const DURA = 12;
+export function avenida(tema, { ancho, alto }, semilla, sentido) {
+  const N = tema.noche, L = 1080, rnd = azar(semilla), entre = (a, b) => a + rnd() * (b - a);
+  const E = estudio({ ancho, alto, tema, fov: 15, tono: N ? 'aces' : 'neutro', bloom: N ? [0.26, 0.4, 1.0] : null, ao: { radio: 9, fuerza: N ? 1 : 1.3, mezcla: N ? 0.7 : 1 }, borde: 0.075, exposicion: N ? 1.15 : 0.92, sat: N ? 1.12 : 1.04, sombra: 430, mapa: 4096, ambiente: N ? 0.42 : 0.5, luz: N ? { pos: [-330, 420, 330], fuerza: 2.3, hemi: 1 } : { pos: [-300, 460, 360], fuerza: 2.9, hemi: 1.15 } }), { escena, camara } = E;
+  const g = new T.Group(); g.scale.x = sentido; escena.add(g); const mundo = new T.Group(); g.add(mundo);
+  // Tres tramos iguales, uno al lado del otro: cuando termina la vuelta, el siguiente ya está en su lugar.
+  const inst = (geo, m, lista, sombra = true) => { const n = lista.length, x = new T.InstancedMesh(geo, m, n * 3), o = new T.Object3D(); for (let r = 0; r < 3; r++) lista.forEach(([p, e = [1, 1, 1], c, giro = [0, 0, 0]], i) => { o.position.set(p[0] + (r - 1) * L, p[1], p[2]); o.scale.set(...e); o.rotation.set(...giro); o.updateMatrix(); x.setMatrixAt(r * n + i, o.matrix); if (c !== undefined) x.setColorAt(r * n + i, new T.Color(c)); }); x.castShadow = x.receiveShadow = sombra; x.frustumCulled = false; if (!sombra) x.userData.sinSombra = true; mundo.add(x); return x; };
+  const franja = (z, w, c, y, r = 0.92) => { const m = malla(new T.PlaneGeometry(L * 4, w), mat(c, { roughness: r }), [0, y, z], g, [-Math.PI / 2, 0, 0]); m.castShadow = false; return m; };
+  franja(-40, 190, N ? 0x14241a : 0xd3e6d9, -0.6); franja(0, 58, tema.calle, 0, N ? 0.6 : 0.92); for (const z of [-35, 35]) franja(z, 12, N ? 0x2b3d33 : 0xeef4f0, 0.5); franja(0, 3.4, N ? 0x1f7a3c : 0x5cc27a, 0.5);
+  inst(new T.BoxGeometry(9, 0.2, 0.9), new T.MeshBasicMaterial({ color: tema.raya }), Array.from({ length: L / 24 }, (_, k) => [-14.5, 14.5].map((z) => [[k * 24 - L / 2, 0.2, z]])).flat(), false);
+  // Dos filas de edificios.
+  const casas = [], techos = []; for (const [z, a, b, alta] of [[-64, 13, 27, 0.14], [-100, 24, 44, 0.24]]) for (let x = -L / 2; x < L / 2 - 14; ) { const w = Math.min(entre(17, 34), L / 2 - x), h = rnd() < alta ? entre(b, b * 1.4) : entre(a, b), f = entre(20, 28), v = rnd() < 0.13, c = v ? (N ? 0x1c6a38 : 0x2fae5c) : tema.casa[Math.floor(rnd() * 3)]; casas.push([[x + w / 2, h / 2, z - entre(0, 5)], [w - 2.5, h, f], c]); techos.push([[x + w / 2, h + 0.7, casas.at(-1)[0][2]], [w - 1.3, 1.4, f + 1.2], N ? new T.Color(c).multiplyScalar(1.35).getHex() : v ? 0x47c676 : 0xffffff]); x += w; }
+  inst(new T.BoxGeometry(1, 1, 1), materialCasas(tema, { paso: [4.6, 6], encendidas: 0.46, periodo: casas.length }), casas); inst(new T.BoxGeometry(1, 1, 1), mat(0xffffff), techos);
+  // Árboles, toborochis y faroles, a los dos lados.
+  const tr = [], co = []; for (const [z, paso] of [[-36, 54], [36, 108]]) for (let k = 0; k < L / paso; k++) { const x = -L / 2 + (k + 0.5) * paso + entre(-7, 7), e = entre(0.72, 1.02) * (z > 0 ? 0.82 : 1), c = rnd() < 0.42 ? tema.flor : tema.arbol; tr.push([[x, 5 * e, z], [e, e, e]]); for (const [a, b, d, r] of [[0, 15, 0, 7.4], [-4.6, 11.6, 1.5, 5.2], [4.8, 12, -1, 5.4]]) co.push([[x + a * e, b * e, z + d * e], [r * e, r * e, r * e], c]); }
+  inst(new T.CylinderGeometry(1.1, 1.9, 10, 8), mat(N ? 0x4a3d31 : 0x9a7455), tr); inst(new T.IcosahedronGeometry(1, 3), mat(0xffffff, { roughness: 0.9 }), co);
+  const po = [], fo = [], ha = [], pi = []; for (let k = 0; k < 10; k++) { const x = -L / 2 + (k + 0.02) * 108; po.push([[x, 15, -31]]); fo.push([[x, 30.6, -31]]); ha.push([[x, 30.6, -29.5], [30, 30, 1]]); pi.push([[x, 0.9, -22], [64, 42, 1], undefined, [-Math.PI / 2, 0, 0]]); }
+  inst(new T.CylinderGeometry(0.6, 0.9, 30, 8), brillante(N ? 0x9fbcad : 0x6f8579, { metalness: 0.5 }), po); inst(new T.SphereGeometry(2.3, 16, 12), new T.MeshStandardMaterial({ color: 0xffffff, emissive: 0xffdf9e, emissiveIntensity: N ? 2.2 : 0.1 }), fo); if (N) { const ad = (c, f) => new T.MeshBasicMaterial({ map: mancha(c, f), transparent: true, blending: T.AdditiveBlending, depthWrite: false }); inst(new T.PlaneGeometry(1, 1), ad('#ffd07a', 0.5), ha, false); inst(new T.PlaneGeometry(1, 1), ad('#ffcf7a', 0.34), pi, false); }
+  // Un micro, como los de la ciudad.
+  const micro = () => { const m = new T.Group(), b = brillante(N ? 0xe8f4ec : 0xffffff), v = brillante(0x16211b, { roughness: 0.1 }), f = brillante(tema.verde); malla(cubo(46, 15, 11.5, 2.2), b, [0, 11, 0], m); malla(cubo(46.4, 3, 11.9, 0.8), f, [0, 6.6, 0], m); for (let k = 0; k < 6; k++) malla(cubo(5.6, 5.6, 11.9, 0.7), v, [-18.4 + k * 6.7, 13.4, 0], m); malla(cubo(1.4, 7.4, 10, 0.5), v, [22.8, 12.8, 0], m); for (const x of [-14, 14]) for (const z of [-5, 5]) malla(new T.CylinderGeometry(2.9, 2.9, 2, 16), mat(0x101512), [x, 2.9, z], m, [Math.PI / 2, 0, 0]); for (const z of [-3.6, 3.6]) { malla(cubo(0.8, 1.7, 2.2, 0.3), new T.MeshBasicMaterial({ color: N ? 0xfff2cc : 0xffffff }), [23.4, 6.6, z], m); malla(cubo(0.8, 1.8, 1.8, 0.3), new T.MeshBasicMaterial({ color: 0xff4a3c }), [-23.4, 7, z], m); } if (N) { const h = malla(new T.PlaneGeometry(60, 34), new T.MeshBasicMaterial({ map: mancha('#fff0c8', 0.7), transparent: true, blending: T.AdditiveBlending, depthWrite: false }), [44, 0.9, 0], m, [-Math.PI / 2, 0, 0]); h.castShadow = h.receiveShadow = false; h.userData.sinSombra = true; } return m; };
+  // Autos: cada uno avanza un número entero de tramos por vuelta. Los de velocidad 1 acompañan a la cámara.
+  const pint = [0xffffff, tema.acento, 0x20262b, 0x1f9d4b, 0xd84b3c, 0xe8efe9], ruedan = [];
+  for (const [z, v, xs] of [[21.5, 2, [-430, -80, 250]], [8.2, 1, [-250, 60, 330]], [-8.2, -1, [-380, -10, 300]], [-21.5, 0, [-300, 170, 420]]]) for (const x of xs) { const bus = v === 1 && x === 60, a = bus ? micro() : auto(tema, pint[Math.floor(rnd() * 6)], { largo: 25, furgon: rnd() < 0.24 }); a.position.z = z; if (v < 0 || (v === 0)) a.rotation.y = Math.PI; a.userData = { x: x + entre(-40, 40), v, f: rnd() }; g.add(a); ruedan.push(a); }
+  const cam = [0, 27.5, 0];
+  function cuadro(t) {
+    const w = TAU * t; mundo.position.x = -t * L; const el = rad(21 + 2.5 * Math.cos(w)), d = 560;
+    camara.position.set(cam[0] + 40 * Math.sin(w), cam[1] + d * Math.sin(el), cam[2] + d * Math.cos(el)); camara.lookAt(cam[0], cam[1], cam[2]); camara.updateMatrixWorld();
+    ruedan.forEach((a) => { const u = a.userData, x = u.x + (u.v - 1) * L * t + (u.v === 1 ? 26 * Math.sin(w + u.f * TAU) : 0); a.position.x = ((((x + L / 2) % L) + L) % L) - L / 2; a.position.y = 0.16 * Math.abs(Math.sin(w * 14 + u.f * 9)); });
+    E.comp.render();
+  }
+  return { cuadro, lienzo: E.lienzo };
+}
