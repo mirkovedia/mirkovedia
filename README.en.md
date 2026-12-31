@@ -39,7 +39,7 @@ I'm a full-stack developer in Santa Cruz de la Sierra, Bolivia, studying Systems
 </picture>
 </a>
 
-### BBTI ERP
+### <picture><source media="(min-width: 744px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>BBTI ERP
 
 Tracks every order at an electrical panel factory, from drawings to delivery. Five signed stages and a link where the client follows progress.
 
@@ -62,7 +62,7 @@ Tracks every order at an electrical panel factory, from drawings to delivery. Fi
 </picture>
 </a>
 
-### KDB Stores
+### <picture><source media="(min-width: 744px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>KDB Stores
 
 Sneaker store where people buy without an account and follow their order live, with an admin panel for products, stock and orders.
 
@@ -85,7 +85,7 @@ Sneaker store where people buy without an account and follow their order live, w
 </picture>
 </a>
 
-### Mirkkkov
+### <picture><source media="(min-width: 744px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>Mirkkkov
 
 Windows forensic agent that, with the player's consent, reconstructs 30 days of activity to detect cheating. A single .exe and 350 automated tests.
 
@@ -108,7 +108,7 @@ Windows forensic agent that, with the player's consent, reconstructs 30 days of 
 </picture>
 </a>
 
-### BarberKO
+### <picture><source media="(min-width: 744px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>BarberKO
 
 Desktop point of sale for barbershops: appointments, cash register and per-barber commissions on one screen. Works offline.
 
@@ -131,7 +131,7 @@ Desktop point of sale for barbershops: appointments, cash register and per-barbe
 </picture>
 </a>
 
-### MapKo
+### <picture><source media="(min-width: 744px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>MapKo
 
 Scans an area on Google Maps and scores from 0 to 100 which businesses need a website, then exports the contacts.
 
@@ -154,7 +154,7 @@ Scans an area on Google Maps and scores from 0 to 100 which businesses need a we
 </picture>
 </a>
 
-### Qupuy
+### <picture><source media="(min-width: 744px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>Qupuy
 
 Courses whose access can be passed on to someone else, like lending a book. Built in 48 hours at the ETH Bolivia Buildathon.
 

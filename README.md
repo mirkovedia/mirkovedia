@@ -39,7 +39,7 @@ Soy desarrollador full-stack en Santa Cruz de la Sierra, Bolivia, y estudio Inge
 </picture>
 </a>
 
-### BBTI ERP
+### <picture><source media="(min-width: 1080px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>BBTI ERP
 
 Sigue cada pedido de una fábrica de tableros eléctricos, de los planos a la entrega. Cinco etapas con firma y un enlace para que el cliente vea el avance.
 
@@ -62,7 +62,7 @@ Sigue cada pedido de una fábrica de tableros eléctricos, de los planos a la en
 </picture>
 </a>
 
-### KDB Stores
+### <picture><source media="(min-width: 1080px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>KDB Stores
 
 Tienda de zapatillas donde se compra sin crear una cuenta y el pedido se sigue en vivo, con panel de productos, stock y pedidos.
 
@@ -85,7 +85,7 @@ Tienda de zapatillas donde se compra sin crear una cuenta y el pedido se sigue e
 </picture>
 </a>
 
-### Mirkkkov
+### <picture><source media="(min-width: 1080px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>Mirkkkov
 
 Agente forense para Windows que, con permiso del jugador, reconstruye 30 días de actividad para detectar trampas. Un solo .exe y 350 pruebas automáticas.
 
@@ -108,7 +108,7 @@ Agente forense para Windows que, con permiso del jugador, reconstruye 30 días d
 </picture>
 </a>
 
-### BarberKO
+### <picture><source media="(min-width: 1080px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>BarberKO
 
 Punto de venta de escritorio para barberías: turnos, caja y comisiones por barbero en una sola pantalla. Funciona sin internet.
 
@@ -131,7 +131,7 @@ Punto de venta de escritorio para barberías: turnos, caja y comisiones por barb
 </picture>
 </a>
 
-### MapKo
+### <picture><source media="(min-width: 1080px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>MapKo
 
 Escanea una zona de Google Maps y puntúa de 0 a 100 qué negocios necesitan un sitio web, para exportar los contactos.
 
@@ -154,7 +154,7 @@ Escanea una zona de Google Maps y puntúa de 0 a 100 qué negocios necesitan un 
 </picture>
 </a>
 
-### Qupuy
+### <picture><source media="(min-width: 1080px)" width="0" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg"><img src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/nada.svg" width="100%" height="1" alt=""></picture>Qupuy
 
 Cursos cuyo acceso se le puede pasar a otra persona, como se presta un libro. Hecho en 48 horas en el ETH Bolivia Buildathon.
 
