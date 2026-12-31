@@ -2,7 +2,7 @@
 
 Hay dos versiones de cada dibujo, y las dos salen de los mismos datos. En modo claro la ciudad está de día y en modo oscuro, de noche.
 
-- **En 3D:** escenas de Three.js renderizadas cuadro por cuadro y guardadas como AVIF animado. Están en `3d/` y los archivos finales, en la rama `animaciones`.
+- **En 3D:** escenas de Three.js renderizadas cuadro por cuadro y guardadas como AVIF animado. De cada una hay también una imagen quieta (`-fija`), que ve quien tiene las animaciones apagadas en su sistema. Están en `3d/` y los archivos finales, en la rama `animaciones`.
 - **En SVG:** dibujos animados hechos con Node, sin dependencias. Los ve quien tenga un navegador que no abre AVIF.
 
 ## Sumar un proyecto
@@ -35,7 +35,7 @@ La portada en 3D la renderiza el workflow **Animaciones 3D** el primero de cada 
 | `3d/avenida.js` | Las dos avenidas que separan las secciones |
 | `3d/cierre.js` | La avenida del final, con el cartel de salida |
 | `3d/comun.js` y `3d/piezas.js` | Luces, materiales, letras y piezas que comparten las escenas |
-| `3d/animar.mjs` | Abre cada escena, saca los cuadros y arma el AVIF |
+| `3d/animar.mjs` | Abre cada escena, saca los cuadros y arma el AVIF animado y el quieto |
 
 Para verlo en tu máquina:
 
