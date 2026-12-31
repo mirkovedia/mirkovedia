@@ -2,8 +2,10 @@
 <a href="https://mirkovedia.vercel.app">
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/ciudad-en-noche.avif">
+  <source media="(prefers-color-scheme: dark)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/ciudad-en-noche-fija.avif">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/anillos-en-oscuro.svg">
   <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/ciudad-en-dia.avif">
+  <source type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/ciudad-en-dia-fija.avif">
   <img width="100%" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/anillos-en-claro.svg" alt="Mirko Baron Vedia, full-stack developer in Santa Cruz de la Sierra, Bolivia. His projects, drawn as a scale model of the city's ring roads">
 </picture>
 <picture>
@@ -30,10 +32,14 @@ I'm a full-stack developer in Santa Cruz de la Sierra, Bolivia, studying Systems
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/bbti-en-noche.avif">
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/bbti-en-noche.avif">
+  <source media="(prefers-color-scheme: dark) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/bbti-en-noche-fija.avif">
+  <source media="(prefers-color-scheme: dark)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/bbti-en-noche-fija.avif">
   <source media="(prefers-color-scheme: dark) and (min-width: 744px)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/bbti-en-oscuro.svg">
   <source media="(prefers-color-scheme: dark)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/bbti-en-oscuro.svg">
   <source media="(prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/bbti-en-dia.avif">
   <source media="(prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/bbti-en-dia.avif">
+  <source media="(min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/bbti-en-dia-fija.avif">
+  <source width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/bbti-en-dia-fija.avif">
   <source media="(max-width: 743px)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/bbti-en-claro.svg">
   <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/bbti-en-claro.svg" alt="Panel with five switches turning on: engineering, logistics, production, testing and delivery">
 </picture>
@@ -53,10 +59,14 @@ Tracks every order at an electrical panel factory, from drawings to delivery. Fi
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/kdb-en-noche.avif">
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/kdb-en-noche.avif">
+  <source media="(prefers-color-scheme: dark) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/kdb-en-noche-fija.avif">
+  <source media="(prefers-color-scheme: dark)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/kdb-en-noche-fija.avif">
   <source media="(prefers-color-scheme: dark) and (min-width: 744px)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/kdb-en-oscuro.svg">
   <source media="(prefers-color-scheme: dark)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/kdb-en-oscuro.svg">
   <source media="(prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/kdb-en-dia.avif">
   <source media="(prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/kdb-en-dia.avif">
+  <source media="(min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/kdb-en-dia-fija.avif">
+  <source width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/kdb-en-dia-fija.avif">
   <source media="(max-width: 743px)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/kdb-en-claro.svg">
   <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/kdb-en-claro.svg" alt="An order moves through six stops, from received to delivered">
 </picture>
@@ -76,10 +86,14 @@ Sneaker store where people buy without an account and follow their order live, w
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mirkkkov-en-noche.avif">
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mirkkkov-en-noche.avif">
+  <source media="(prefers-color-scheme: dark) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mirkkkov-en-noche-fija.avif">
+  <source media="(prefers-color-scheme: dark)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mirkkkov-en-noche-fija.avif">
   <source media="(prefers-color-scheme: dark) and (min-width: 744px)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mirkkkov-en-oscuro.svg">
   <source media="(prefers-color-scheme: dark)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mirkkkov-en-oscuro.svg">
   <source media="(prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mirkkkov-en-dia.avif">
   <source media="(prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mirkkkov-en-dia.avif">
+  <source media="(min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mirkkkov-en-dia-fija.avif">
+  <source width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mirkkkov-en-dia-fija.avif">
   <source media="(max-width: 743px)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mirkkkov-en-claro.svg">
   <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mirkkkov-en-claro.svg" alt="Thirty days of PC activity with a burst of deleted files flagged">
 </picture>
@@ -99,10 +113,14 @@ Windows forensic agent that, with the player's consent, reconstructs 30 days of 
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/barberko-es-noche.avif">
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/barberko-es-noche.avif">
+  <source media="(prefers-color-scheme: dark) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/barberko-es-noche-fija.avif">
+  <source media="(prefers-color-scheme: dark)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/barberko-es-noche-fija.avif">
   <source media="(prefers-color-scheme: dark) and (min-width: 744px)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/barberko-en-oscuro.svg">
   <source media="(prefers-color-scheme: dark)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/barberko-en-oscuro.svg">
   <source media="(prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/barberko-es-dia.avif">
   <source media="(prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/barberko-es-dia.avif">
+  <source media="(min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/barberko-es-dia-fija.avif">
+  <source width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/barberko-es-dia-fija.avif">
   <source media="(max-width: 743px)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/barberko-en-claro.svg">
   <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/barberko-en-claro.svg" alt="Schedule for three barbers and a receipt printing offline">
 </picture>
@@ -122,10 +140,14 @@ Desktop point of sale for barbershops: appointments, cash register and per-barbe
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mapko-es-noche.avif">
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mapko-es-noche.avif">
+  <source media="(prefers-color-scheme: dark) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mapko-es-noche-fija.avif">
+  <source media="(prefers-color-scheme: dark)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mapko-es-noche-fija.avif">
   <source media="(prefers-color-scheme: dark) and (min-width: 744px)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mapko-en-oscuro.svg">
   <source media="(prefers-color-scheme: dark)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mapko-en-oscuro.svg">
   <source media="(prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mapko-es-dia.avif">
   <source media="(prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mapko-es-dia.avif">
+  <source media="(min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mapko-es-dia-fija.avif">
+  <source width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/mapko-es-dia-fija.avif">
   <source media="(max-width: 743px)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mapko-en-claro.svg">
   <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/mapko-en-claro.svg" alt="A radar sweeps a map and scores the businesses it finds">
 </picture>
@@ -145,10 +167,14 @@ Scans an area on Google Maps and scores from 0 to 100 which businesses need a we
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/qupuy-en-noche.avif">
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/qupuy-en-noche.avif">
+  <source media="(prefers-color-scheme: dark) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/qupuy-en-noche-fija.avif">
+  <source media="(prefers-color-scheme: dark)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/qupuy-en-noche-fija.avif">
   <source media="(prefers-color-scheme: dark) and (min-width: 744px)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/qupuy-en-oscuro.svg">
   <source media="(prefers-color-scheme: dark)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/qupuy-en-oscuro.svg">
   <source media="(prefers-reduced-motion: no-preference) and (min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/qupuy-en-dia.avif">
   <source media="(prefers-reduced-motion: no-preference)" width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/qupuy-en-dia.avif">
+  <source media="(min-width: 744px)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/qupuy-en-dia-fija.avif">
+  <source width="100%" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/qupuy-en-dia-fija.avif">
   <source media="(max-width: 743px)" width="100%" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/qupuy-en-claro.svg">
   <img align="left" width="380" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/qupuy-en-claro.svg" alt="Access passes from María to her sister and then to a neighbor">
 </picture>
@@ -169,8 +195,10 @@ Courses whose access can be passed on to someone else, like lending a book. Buil
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida1-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida1-es-noche-fija.avif">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/avenida-1-oscuro.svg">
   <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida1-es-dia.avif">
+  <source type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida1-es-dia-fija.avif">
   <img width="100%" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/avenida-1-claro.svg" alt="">
 </picture>
 </p>
@@ -207,8 +235,10 @@ Courses whose access can be passed on to someone else, like lending a book. Buil
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida2-es-noche.avif">
+  <source media="(prefers-color-scheme: dark)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida2-es-noche-fija.avif">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/avenida-2-oscuro.svg">
   <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida2-es-dia.avif">
+  <source type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/avenida2-es-dia-fija.avif">
   <img width="100%" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/avenida-2-claro.svg" alt="">
 </picture>
 </p>
@@ -232,8 +262,10 @@ Courses whose access can be passed on to someone else, like lending a book. Buil
 <a href="https://mirkovedia.vercel.app/contacto">
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/cierre-en-noche.avif">
+  <source media="(prefers-color-scheme: dark)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/cierre-en-noche-fija.avif">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/cierre-en-oscuro.svg">
   <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/cierre-en-dia.avif">
+  <source type="image/avif" srcset="https://raw.githubusercontent.com/mirkovedia/mirkovedia/animaciones/cierre-en-dia-fija.avif">
   <img width="100%" loading="lazy" src="https://raw.githubusercontent.com/mirkovedia/mirkovedia/main/assets/cierre-en-claro.svg" alt="Next exit: your project. Tell me what you need">
 </picture>
 </a>
