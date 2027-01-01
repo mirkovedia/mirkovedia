@@ -1,0 +1,1 @@
+Las animaciones 3D del perfil. Las genera el workflow **Animaciones 3D** a partir de [`dibujos/3d`](https://github.com/mirkovedia/mirkovedia/tree/main/dibujos/3d), así que no hace falta tocarlas a mano.
